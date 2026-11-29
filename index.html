@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess a Number</title>
+
+    <link rel="stylesheet" href="scrpt.css" />
+
+    <!-- Classic video game font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+      rel="stylesheet" />
+  </head>
+  <body>
+    <header>
+      <button class="again">Again!</button>
+      <p class="between">(Between 1 and 20)</p>
+    </header>
+
+    <main>
+      <h1>Guess a Number!</h1>
+
+      <div class="number-bar"><span class="number">?</span></div>
+
+      <section class="game-area">
+        <div class="left-side">
+          <input type="number" class="guess" />
+
+          <button class="check">Check!</button>
+        </div>
+
+        <div class="right-side">
+          <p class="message">Start to guess...</p>
+          <p class="score">
+            Score:
+            <span class="score-num">20</span>
+          </p>
+          <p>
+            high score:
+            <span class="highscore">0</span>
+          </p>
+        </div>
+      </section>
+    </main>
+    <script src="./script.js"></script>
+  </body>
+</html>
